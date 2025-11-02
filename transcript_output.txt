@@ -1,0 +1,4 @@
+Found caption URL, fetching transcript...
+
+
+Transcript extracted: 1 words
